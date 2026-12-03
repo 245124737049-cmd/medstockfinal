@@ -1,0 +1,43 @@
+MEDSTOCK — FEATURE INVENTORY
+Brand: MedStock
+
+CORE PHARMACY MODULES
+- Dashboard and command center
+- Medicine catalog and batch-level inventory
+- Expiry and low-stock management
+- Billing / POS and finance
+- Purchase management and supplier records
+- Customer records
+- Incoming orders and fulfillment
+- Prescription and medication safety
+- Returns, recalls and compliance
+- Employee and branch management
+- Reports, analytics and automation
+- Barcode and smart shelf locator
+
+ORDER-TO-DELIVERY WORKFLOW
+1. Receive order with customer name, phone, medicine items, total, payment and delivery address.
+2. New order appears in incoming queue.
+3. Accept or reject the order.
+4. Mark accepted order packed and ready.
+5. Assign a named delivery partner and ETA.
+6. Start delivery; partner/customer call links are available.
+7. View order on Hyderabad OpenStreetMap basemap and advance route progress.
+8. Mark delivered; order timeline and activity log are saved.
+
+BARCODE
+- Camera scanner using getUserMedia + native BarcodeDetector when supported.
+- EAN/UPC/Code 128/Code 39/QR formats.
+- Manual lookup and hardware scanner keyboard-input fallback.
+- Register unknown barcode against a medicine and batch/rack.
+- Product stock, expiry, batch, rack and price lookup.
+
+PERSISTENCE
+- localStorage persistence for app orders, delivery assignments, event history, medicine list, customers and legacy orders.
+- Data remains after refresh in the same browser profile.
+
+HONEST LIMITATIONS
+- Route progress is simulated in this standalone package.
+- Real live rider GPS needs rider-side location permission and a backend realtime channel.
+- Cross-device shared records, secure user accounts, real notifications, payment processing and production-grade map routing require server-side integrations.
+- Camera needs HTTPS/localhost and browser BarcodeDetector support.
